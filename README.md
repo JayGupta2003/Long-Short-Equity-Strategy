@@ -4,7 +4,7 @@
 
 This project implements a quantitative investment framework designed to backtest **Cross-Sectional Momentum** strategies within the S\&P 500 universe. The core hypothesis explores the "Momentum Anomaly"—the tendency for assets that have performed well in the past to continue performing well in the near future.
 
-The system features a **dynamic scraping engine** to build the investment universe, a **vectorized backtesting core** for rapid simulation, and a **risk analytics module** to evaluate portfolio concentration trade-offs (e.g., Idiosyncratic Risk vs. Diversification).
+The system features a **dynamic scraping engine** to build the investment dataset, a **vectorized backtesting core** for rapid simulation, and a **risk analytics module** to evaluate portfolio concentration trade-offs (e.g., Idiosyncratic Risk vs. Diversification).
 
 ---
 
@@ -32,7 +32,7 @@ Long-Short-Equity-Strategy/
 
 ## Strategy Methodology
 
-### 1\. Investment Universe
+### 1\. Investment Data
 
 - **Source:** S\&P 500 Constituents.
 - **Acquisition:** Dynamically scraped from Wikipedia to ensure up-to-date ticker lists.
@@ -80,8 +80,8 @@ _Note: Returns shown are gross of transaction costs._
 1.  **Clone the repository:**
 
     ```bash
-    git clone https://github.com/yourusername/long-short-equity.git
-    cd long-short-equity
+    git clone https://github.com/JayGupta2003/long-short-equity-strategy.git
+    cd long-short-equity-strategy
     ```
 
 2.  **Install dependencies:**
